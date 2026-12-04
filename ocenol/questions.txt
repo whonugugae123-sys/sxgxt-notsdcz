@@ -1,0 +1,98 @@
+[α-수소와 엔올] 산 조건에서는 엔올, 염기 조건에서는 엔올레이트가 카보닐의 α-탄소를 친핵체로 만든다.	O → 산 조건: keto ⇌ enol / 염기 조건: B:가 α-H를 떼어 enolate(엔올 음이온).	e01A.webp	302
+[α-수소와 엔올] 엔올레이트 음이온에서 친전자체(E)와 결합하는 친핵성 자리는 카보닐 탄소이다.	X → α-탄소가 친핵체. 카보닐 탄소(δ+)는 친전자체 자리.	e01A.webp	302
+[α-수소와 엔올] 알데하이드·케톤은 친핵성 첨가반응을, 카복실산 유도체는 친핵성 치환반응을 하며, α-치환은 엔올레이트를 만들어 α-탄소에서 치환을 진행시키는 반응이다.	O	e01A.webp	302
+[α-H 산도] 알데하이드의 α-H(pKa 약 18)는 케톤의 α-H(pKa 약 20)보다 산성이 약하다.	X → 알데하이드(18)가 케톤(20)보다 산성이 크다.	e02.webp	302
+[α-H 산도] 산 염화물의 α-H(pKa 약 16)는 Cl이 EWG로 작용해 케톤보다 산성이 크다.	O	e02.webp	302
+[α-H 산도] 에스터의 α-H(pKa 약 25)는 OCH₃가 강한 EDG여서 케톤(20)보다 산성이 약하다.	O	e02.webp	302
+[α-H 산도] 아마이드의 α-H는 pKa 약 30으로, 에스터의 α-H보다 산성이 크다.	X → NR₂는 매우 강한 EDG → pKa 30으로 에스터(25)보다 산성이 작다.	e02.webp	302
+[α-H 산도] CH₃–C≡N의 α-H는 pKa 약 25로, 케톤의 α-H보다 산성이 크다.	X → 나이트릴 25 > 케톤 20(pKa) → 케톤보다 약하고 에스터와 비슷.	e02.webp	302
+[α-H 산도] α-H 산성의 크기는 1,3-다이케톤(pKa 9) > β-keto ester(11) > malonic ester(13) 순이다.	O → 양쪽이 OR(강EDG)일수록 산성↓.	e02.webp	302
+[α-H 산도] diethyl malonate의 α-H는 양쪽 OR 때문에 β-keto ester의 α-H보다 산성이 크다.	X → 강한 EDG(OR)가 두 개 → pKa 13으로 β-keto ester(11)보다 약하다.	e02.webp	302
+[강염기] LDA는 diisopropylamine의 N–H를 NaOH로 떼어 만든다.	X → n-BuLi(:Bu⁻ Li⁺)로 떼어 만든다.	e02.webp	302
+[강염기] LDA의 짝산(diisopropylamine)은 pKa 약 36이므로 대부분의 카보닐 화합물에서 α-양성자를 쉽게 떼어낼 수 있다.	O	e02.webp	302
+[강염기] NaH·KH의 H⁻는 양성자를 받아 H₂(pKa 약 35)가 되므로 강염기로 쓰인다.	O	e02.webp	302
+[알파 할로젠화] 산 촉매 α-할로젠화(X₂, H⁺/AcOH)는 엔올레이트를 거쳐 진행된다.	X → enolate 아님! 산 조건에서 생긴 엔올(C=C)이 X–X를 공격한다.	e01A.webp	302
+[알파 할로젠화] 산 촉매 α-할로젠화의 반응 속도는 k[Carbonyl][H⁺]로, X₂ 농도와 무관하다.	O → 엔올화가 느린 단계.	e01A.webp	302
+[알파 할로젠화] 산 촉매 α-할로젠화에는 Cl₂와 Br₂만 쓸 수 있고 I₂는 쓰지 않는다.	X → X₂ : Cl₂, Br₂, I₂ 모두 가능.	e01A.webp	302
+[알파 할로젠화] cyclohexanone을 Br₂/AcOH로 α-브로민화한 뒤 pyridine(또는 Li₂CO₃, LiBr, DMF)으로 처리하면 α,β-불포화 케톤이 생긴다.	O → E2 제거로 엔온.	e01A.webp	302
+[알파 할로젠화] 2-bromocyclohexanone을 pyridine으로 처리하면 SN2로 피리디늄 치환체가 주생성물이 된다.	X → pyridine은 염기로 작용해 E2 → cyclohex-2-enone.	e01A.webp	302
+[HVZ 반응] Hell–Volhard–Zelinski 반응은 카복실산을 1. Br₂, PBr₃ 2. H₂O로 처리해 α-브로모 카복실산을 얻는다.	O	e01B.webp	302
+[HVZ 반응] HVZ 반응은 카복실산의 엔올레이트가 Br₂를 공격해 진행된다.	X → enolate 아님! PBr₃로 아실 브로마이드를 만든 뒤 그 엔올이 Br₂를 공격.	e01B.webp	302
+[HVZ 반응] HVZ에서 PBr₃는 카복실산을 아실 할라이드로 바꾸고, 마지막 H₂O는 α-브로모 아실 할라이드를 가수분해해 카복실산으로 되돌린다.	O → 아실할라이드 제법 → α-할로젠화 → 가수분해.	e01B.webp	302
+[HVZ 반응] HVZ 반응에서는 PBr₃ 대신 P를 쓸 수 없다.	X → P를 써도 된다. P + Br₂ → PBr₃가 생긴다.	e01B.webp	302
+[할로폼 반응] 할로폼 반응은 메틸 케톤을 과량의 X₂, NaOH로 처리해 카복실산 음이온과 CHX₃를 만든다.	O	e01C.webp	302
+[할로폼 반응] 할로폼 반응은 산 조건에서 엔올을 거쳐 진행된다.	X → 염기 조건(NaOH). 엔올레이트가 I–I를 공격.	e01C.webp	302
+[할로폼 반응] 할로폼 반응은 X₂ 1당량으로 메틸기에 할로젠이 하나만 붙고 멈춘다.	X → 과량 X₂ → CX₃까지 치환된 뒤 ⁻OH 공격으로 CX₃⁻가 떨어진다.	e01C.webp	302
+[할로폼 반응] 할로폼 반응에서 CX₃⁻는 ⁻OH가 카보닐 탄소를 공격해 생긴 사면체 중간체에서 이탈기로 떨어진다.	O	e01C.webp	302
+[할로폼 반응] I₂/NaOH 처리 시 CHI₃ 침전이 생기면 CH₃–C(=O)– (메틸 케톤 또는 R = H인 acetaldehyde)를 가진 카보닐임을 알 수 있다.	O → 메틸기 가진 카보닐 검출법.	e01C.webp	302
+[엔올레이트 알킬화] 엔올레이트 알킬화는 엔올레이트가 RX를 SN2로 공격하는 반응이다.	O	e01D.webp	302
+[엔올레이트 알킬화] 엔올레이트 알킬화에는 3차 할로젠화 알킬도 잘 쓰인다.	X → SN2이므로 CH₃X, 1°RX만.	e01D.webp	302
+[엔올레이트 알킬화] 엔올레이트 알킬화의 염기로 LDA, KH, NaOEt를 쓸 수 있다.	O	e01D.webp	302
+[엔올레이트 알킬화] 2-methylcyclohexanone이 메틸이 붙은 α-탄소(3°H)에서 알킬화되면 2,2-dimethylcyclohexanone, 반대쪽(2°H)에서 되면 2,6-dimethylcyclohexanone이 생긴다.	O → 비대칭 카보닐은 두 엔올레이트가 가능.	e01D.webp	302
+[속도론적 vs 열역학적] 비대칭 케톤의 속도론적 엔올레이트는 더 치환된 α-탄소(3°H)의 H를 떼어 생긴다.	X → 입체장애가 작은 덜 치환된 α-탄소(2°H)에서 생긴다.	e03A.webp	303
+[속도론적 vs 열역학적] 속도론적 엔올레이트 조건은 NaOEt, EtOH, 25°C이다.	X → LDA(비친핵성 염기), aprotic(THF), 저온(−78°C).	e03A.webp	303
+[속도론적 vs 열역학적] 열역학적 엔올레이트는 NaOEt·KH 같은 강염기, protic 용매(EtOH), 실온(25°C)에서 생긴다.	O → 더 치환된 C=C를 가진 엔올레이트.	e03A.webp	303
+[속도론적 vs 열역학적] 속도론적 엔올레이트를 얻으려면 반응 시간을 길게 하는 것이 유리하다.	X → 속도론적 = 반응시간↓, 열역학적 = 반응시간↑.	e03A.webp	303
+[말론산 에스터 합성] 말론산 에스터 합성은 diethyl malonate를 NaOEt, RX로 알킬화한 뒤 H₃O⁺·가열로 가수분해·탈카복실화한다.	O → Alkylation → Decarboxylation.	e03B.webp	303
+[말론산 에스터 합성] 말론산 에스터 합성의 생성물은 R보다 탄소 2개 늘어난 카복실산이다.	O → R–CH₂–COOH.	e03B.webp	303
+[말론산 에스터 합성] 말론산 에스터 합성에서 CO₂는 가수분해 전 알킬화 단계에서 빠져나간다.	X → 알킬화 → 가수분해(H₃O⁺) → 가열 탈카복실화 순서. CO₂는 마지막.	e03B.webp	303
+[말론산 에스터 합성] 에스터에 염기를 쓸 때는 에스터의 OR과 같은 알콕사이드(예: 에틸 에스터에 NaOEt)를 쓴다.	O → 다른 OR(⁻OMe)을 쓰면 에스터 교환으로 생성물이 섞인다.	e03B.webp	303
+[말론산 에스터 합성] diethyl malonate에 NaOMe를 염기로 써도 생성물이 섞이는 문제는 없다.	X → ⁻OMe가 카보닐을 공격해 OEt와 교환 → 메틸·에틸 에스터 혼합.	e03B.webp	303
+[아세토아세트산 에스터 합성] 아세토아세트산 에스터 합성에는 α-H를 가진 모든 β-keto ester를 쓸 수 있다.	O	e03C.webp	303
+[아세토아세트산 에스터 합성] 아세토아세트산 에스터 합성은 알킬화 → 탈카복실화를 거쳐 R보다 탄소 3개 이상 늘어난 케톤을 만든다.	O → 말론산(2개 늘어난 카복실산)과 구분.	e03C.webp	303
+[아세토아세트산 에스터 합성] ethyl acetoacetate의 IUPAC 이름은 ethyl 2-oxobutanoate이다.	X → ethyl 3-oxobutanoate.	e03C.webp	303
+[아세토아세트산 에스터 합성] 말론산 에스터 합성으로 R보다 탄소 3개 늘어난 메틸 케톤을 만든다.	X → 그건 아세토아세트산 에스터 합성. 말론산 = 탄소 2개 늘어난 카복실산.	e04B.webp	304
+[에스터·나이트릴 알킬화] 에스터·나이트릴의 α-H(pKa 약 25)를 직접 알킬화할 때는 LDA(짝산 pKa 36)를 염기로 쓴다.	O → SN2, B = LDA.	e04A.webp	304
+[에스터·나이트릴 알킬화] γ-butyrolactone을 1. LDA, THF 2. CH₃I로 처리하면 카보닐 옆 α-탄소가 메틸화된다.	O	e04A.webp	304
+[에스터·나이트릴 알킬화] phenylacetonitrile(PhCH₂CN)을 LDA, CH₃I로 처리하면 벤젠 고리에 메틸기가 붙는다.	X → α-탄소(벤질 위치)가 메틸화 → PhCH(CH₃)CN.	e04A.webp	304
+[알돌 축합] aldol은 aldehyde + alcohol에서 온 이름이며, 알돌 생성물은 α-hydroxy carbonyl이다.	X → β-hydroxy carbonyl = aldol.	e05A.webp	305
+[알돌 축합] 알돌 생성물이 탈수되어 α,β-불포화 카보닐이 되는 단계는 E1 메커니즘이다.	X → E1cB(엔올레이트를 거쳐 ⁻OH가 이탈).	e05A.webp	305
+[알돌 축합] 알돌 축합의 추진력은 탈수로 생긴 C=C가 C=O와 짝지음(conjugation)되어 열역학적으로 안정해지는 것이다.	O	e05A.webp	305
+[알돌 축합] 알돌 반응에는 염기를 1당량 이상 써야 한다.	X → 촉매량. 염기가 재생된다. (Claisen은 1당량.)	e05A.webp	305
+[알돌 축합] 축합반응은 두 분자가 결합하면서 H₂O 같은 분자량이 작은 분자가 떨어지는 반응이다.	O	e05A.webp	305
+[혼합 알돌] α-H를 가진 acetaldehyde와 propanal을 NaOH로 반응시키면 알돌 생성물이 2가지 생긴다.	X → A←A, B←B, A←B, B←A 4가지 혼합물.	e05B.webp	305
+[혼합 알돌] 혼합 알돌의 해결책은 한쪽만 α-H를 가지거나, 한쪽이 특별히 산성인 α-H를 가지는 경우이다.	O	e05B.webp	305
+[혼합 알돌] 2-methylcyclohexanone + benzaldehyde(NaOEt) 반응에서 benzaldehyde는 α-H가 없어 친전자체로만 작용한다.	O → 케톤의 CH₂ 쪽(메틸 반대편)이 반응해 benzylidene 생성물.	e05B.webp	305
+[혼합 알돌] cyclohexanone + ethyl acetoacetate(NaOEt) 반응에서는 cyclohexanone이 엔올레이트가 되어 ethyl acetoacetate를 공격한다.	X → ethyl acetoacetate의 CH₂(pKa 11)가 cyclohexanone(20)보다 훨씬 산성 → 이쪽이 엔올레이트.	e05B.webp	305
+[분자내 알돌] 분자내 알돌에서 1,4-다이케톤은 5각 고리, 1,5-다이케톤은 6각 고리를 만든다.	O	e06A.webp	306
+[분자내 알돌] 2,5-hexanedione을 NaOH로 처리하면 분자내 알돌·탈수로 3-methylcyclopent-2-enone이 생긴다.	O → 1,4-diketo → 5각.	e06A.webp	306
+[분자내 알돌] 1,6-다이케톤의 분자내 알돌은 주로 7각 고리를 만든다.	X → 1,6-diketo → 5각(major).	e06A.webp	306
+[카니자로 반응] 카니자로 반응은 α-H가 없는 알데하이드에 국한된 반응이다.	O	e06B.webp	306
+[카니자로 반응] 카니자로 반응은 한 분자는 산화, 한 분자는 환원되는 불균등화 반응이다.	O	e06B.webp	306
+[카니자로 반응] benzaldehyde의 카니자로 반응에서 benzoic acid는 환원 생성물, benzyl alcohol은 산화 생성물이다.	X → RCOOH = 산화, ROH = 환원.	e06B.webp	306
+[카니자로 반응] 카니자로 반응의 첫 단계는 ⁻OH가 알데하이드의 α-H를 떼어 엔올레이트를 만드는 것이다.	X → α-H 없음. ⁻OH가 카보닐에 첨가 → 사면체 중간체가 다른 알데하이드에 H⁻ 전달.	e06B.webp	306
+[카니자로 반응] 카니자로 반응 메커니즘은 NADH에 의한 카보닐의 생물학적 환원과 유사하다.	O → 생체 내 NADH → NAD⁺ 과정.	e11.webp	169
+[카니자로 반응] NADH가 pyruvate를 (S)-lactate로 환원할 때 NADH는 H⁺ 제공체로 작용한다.	X → H⁻(하이드라이드) 제공시약.	e06B.webp	306
+[Claisen 축합] Claisen 축합은 에스터 두 분자가 NaOEt로 축합해 β-keto ester와 R′OH를 만든다.	O	e07A.webp	307
+[Claisen 축합] Claisen 축합의 반응물 에스터는 α-H가 1개만 있어도 된다.	X → α-H가 2개 이상. 생성된 β-keto ester의 α-H를 떼어내야 반응이 진행된다.	e07A.webp	307
+[Claisen 축합] Claisen 축합의 추진력은 생성된 β-keto ester의 α-H(pKa 약 11)의 산성도이다.	O	e07A.webp	307
+[Claisen 축합] Claisen 축합은 알돌처럼 촉매량의 염기로 충분하다.	X → 1당량 사용(○), 촉매량(×). 추진력 단계에서 염기가 소모.	e07A.webp	307
+[Claisen 축합] Claisen 후 H₃O⁺는 work-up(양성자화)이며, β-keto ester가 가수분해되지 않게 주의한다.	O → 가수분해 X 주의.	e11.webp	169
+[Claisen 축합] 알돌은 친핵성 첨가인 반면, Claisen은 사면체 중간체에서 알콕사이드(⁻OR′)가 떨어지는 친핵성 아실 치환이다.	O	e07A.webp	307
+[Dieckmann 고리화] Dieckmann 고리화는 분자내 Claisen 축합이다.	O	e07B.webp	307
+[Dieckmann 고리화] Dieckmann 고리화에서 1,6-diester는 6각, 1,7-diester는 7각 고리를 만든다.	X → 1,6-diester → 5각, 1,7-diester → 6각.	e07B.webp	307
+[Dieckmann 고리화] diethyl heptanedioate(1,7-diester)를 1. NaOEt 2. H₃O⁺로 처리하면 ethyl 2-oxocyclohexanecarboxylate가 생긴다.	O	e07B.webp	307
+[Michael 반응] Michael 반응은 엔올레이트가 친핵체로서 α,β-불포화 카보닐에 1,4-첨가하는 반응이다.	O	e07C.webp	307
+[Michael 반응] Michael 반응의 생성물은 1,3-다이카보닐 화합물이다.	X → 1,5-diketo.	e07C.webp	307
+[Michael 반응] Michael 반응에서 엔올레이트는 α,β-불포화 카보닐의 α-탄소를 공격한다.	X → β-탄소를 공격(1,4-첨가).	e07C.webp	307
+[Michael 반응] Michael donor로는 1,3-다이케톤 엔올레이트처럼 안정화된(약염기) 친핵체가 좋다 — "약염강친".	O	e07C.webp	307
+[Michael 반응] acrylonitrile(CH₂=CHCN), nitroethylene, α,β-불포화 아마이드·에스터는 Michael acceptor가 될 수 없다.	X → 모두 Michael acceptor.	e08A.webp	308
+[Michael 반응] RCH₂NO₂(pKa 약 10)와 β-ketonitrile은 Michael donor가 될 수 있다.	O	e08A.webp	308
+[Michael 반응] MVK(methyl vinyl ketone)는 대표적인 Michael donor이다.	X → α,β-불포화 카보닐 → Michael acceptor.	e08A.webp	308
+[엔아민] Stork 엔아민 반응은 엔아민이 친핵체로서 α,β-불포화 카보닐에 1,4-첨가하는 반응이다.	O	e08B.webp	308
+[엔아민] Stork 반응 뒤 H₃O⁺로 이민(iminium) 중간체를 가수분해하면 1,5-다이케톤이 생긴다.	O → 1,4-add → Imine 가수분해.	e09.webp	308
+[엔아민] 엔아민은 cyclohexanone과 3차 아민을 미량의 산과 반응시켜 만든다.	X → 2차 아민(pyrrolidine).	e08C.webp	308
+[엔아민] 엔아민에서 친핵성 탄소는 질소가 붙은 탄소이다.	X → 질소에서 먼 β-탄소(원래 카보닐의 α-탄소)가 친핵체.	e08B.webp	308
+[엔아민] 엔아민은 CH₃Br 같은 할로젠화 알킬과의 SN2 알킬화, CH₃COCl과의 아실화에도 친핵체로 쓰인다.	O	e08C.webp	308
+[엔아민] cyclohexanone의 pyrrolidine 엔아민을 CH₃COCl로 아실화한 뒤 가수분해하면 1,3-다이케톤(2-acetylcyclohexanone)이 생긴다.	O	e09.webp	308
+[Robinson 고리화] Robinson 고리화는 Michael 반응 뒤 분자내 알돌 반응(축합)이 이어지는 반응이다.	O → ⚠ 필기와 다름: 총정리 필기에는 "(Michael→stork)"로 적혀 있지만 교재대로 Michael → 분자내 aldol.	e10A.webp	309
+[Robinson 고리화] Robinson 고리화에서 Nu는 β-keto ester·다이케톤 엔올레이트, E는 α,β-불포화 카보닐이다.	O	e10A.webp	309
+[Robinson 고리화] 2-methylcyclohexane-1,3-dione을 1. NaOEt 2. MVK 3. NaOH로 처리하면 1,5-다이케톤 중간체를 거쳐 이중고리 엔온이 생긴다.	O	e10A.webp	309
+[Robinson 고리화] Robinson 고리화로 새로 생기는 고리는 5각 고리이다.	X → 6각 고리(cyclohexenone).	e10A.webp	309
+[Robinson 고리화] Robinson 고리화 마지막 탈수(축합)의 추진력은 새 C=C가 C=O와 짝지음되는 것이며, 이 반응은 스테로이드 합성에 쓰인다.	O	e10A.webp	309
+[Heck 반응] Heck 반응은 Pd(OAc)₂, Et₃N 조건에서 PhBr 같은 할로젠화물과 알켄을 짝지어 치환 알켄을 만든다.	O → ⚠ 필기와 다름: 필기에 "Heck = Suzuki 반응"으로 적혀 있지만 둘은 서로 다른 Pd 짝지음 반응.	e10B.webp	309
+[Heck 반응] Heck 반응으로 생긴 치환 알켄은 주로 Z 배열이다.	X → E 배열.	e10B.webp	309
+[나일론] Nylon 6,6은 탄소 6개 다이카복실산과 탄소 6개 다이아민의 축합 중합으로 만든다.	O	e12.webp	169
+[나일론] Nylon 6,10은 탄소 10개 다이카복실산과 탄소 6개 다이아민으로 만든다.	O → HOOC(CH₂)₈COOH + H₂N(CH₂)₆NH₂.	e12.webp	169
+[나일론] Nylon 6은 고리형 아마이드(caprolactam)의 개환 중합으로 만든다.	O	e12.webp	169
+[나일론] 나일론은 첨가 중합으로 만들어지며 에스터 작용기를 가진다.	X → 축합 중합, 아마이드 작용기.	e12.webp	169

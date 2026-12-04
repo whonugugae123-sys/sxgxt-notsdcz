@@ -1,0 +1,81 @@
+[물성] 끓는점은 2-methyl-1-butene < 2-butanone < 2-butanol < propionic acid 순이다.	O	c01A.webp	292
+[물성] 분자량이 비슷하면 알코올(2-butanol)이 카복실산(propionic acid)보다 끓는점이 높다.	X → 카복실산이 가장 높다(propionic acid > 2-butanol).	c01A.webp	292
+[물성] 카복실산은 C, H, O만 가진 화합물 중 가장 산성이 강하다.	O	c01A.webp	292
+[카복실산 명명법] 카복실산은 COOH를 포함하는 가장 긴 사슬을 모체로, 알케인 이름의 −e를 −oic acid로 바꾼다.	O → Alkane + oic acid (CH₃COOH = ethanoic acid = acetic acid).	c01A.webp	292
+[카복실산 명명법] 사슬 카복실산의 번호는 치환기에 가까운 말단부터 매긴다(예: 4-methylpentanoic acid).	X → −COOH 탄소가 항상 C1.	c01A.webp	292
+[카복실산 명명법] COOH가 고리에 붙으면 고리 이름 + carboxylic acid로 명명하고, COOH 탄소에 번호 1을 붙인다.	X → COOH가 붙은 고리 탄소가 C1이고, COOH 자체에는 번호를 붙이지 않는다.	c01A.webp	292
+[카복실산 명명법] HOOC–CH₂–CH(Et)–CH₂CH₂–CH(CH₃)–CH₂–COOH의 이름은 3-ethyl-6-methyloctanedioic acid이다.	O	c01A.webp	292
+[카복실산 제법] 톨루엔을 KMnO₄로 산화하면 benzaldehyde에서 멈춘다.	X → benzoic acid까지 산화(산화제 KMnO₄, Na₂Cr₂O₇).	c01B.webp	292
+[카복실산 제법] 알켄을 KMnO₄, H₃O⁺, Δ로 산화성 분해할 때 syn-첨가로 고리 중간체를 거친다.	O	c01B.webp	292
+[카복실산 제법] KMnO₄에 의한 알켄 산화성 분해는 전자가 부족한 알켄일수록 빠르다.	X → 전자가 풍부한 알켄일수록 반응성↑.	c01B.webp	292
+[카복실산 제법] 1-butene을 O₃ 처리 후 H₂O₂로 처리하면 propanoic acid와 formic acid(HCOOH)가 생긴다.	O → 산화성 work-up(H₂O₂)이므로 알데하이드가 아닌 카복실산.	c01B.webp	292
+[카복실산 제법] 1차 알코올과 알데하이드는 CrO₃/H₃O⁺(또는 KMnO₄, Na₂Cr₂O₇)로 산화하면 카복실산이 된다.	O	c02A.webp	293
+[카복실산 제법] chloroethane을 1. Mg, ether 2. CO₂ 3. H₃O⁺로 처리하면 탄소수가 같은 acetic acid가 생긴다.	X → CO₂ 탄소가 붙어 탄소 1개 늘어난 propanoic acid.	c02A.webp	293
+[카복실산 제법] Kolbe 반응에서 페녹사이드가 CO₂를 공격해 para-hydroxybenzoic acid가 생긴다.	X → ortho 위치 → salicylic acid(o-hydroxybenzoic acid).	c02A.webp	293
+[카복실산 제법] 나이트릴을 NaOH/H₂O로 가수분해하면 RCOOH와 NH₄⁺가 생긴다.	X → 염기: RCOO⁻ + NH₃ / 산(H₃O⁺): RCOOH + NH₄⁺.	c02A.webp	293
+[카복실산의 반응] 카복실산은 SOCl₂(또는 PBr₃)로 산 할로젠화물이 되며, SOCl₂의 부산물로 SO₂가 나온다.	O	c02B.webp	293
+[카복실산의 반응] 아세트산 두 분자를 800°C로 가열하면 H₂O가 빠져 acetic anhydride가 생긴다.	O	c02B.webp	293
+[카복실산의 반응] succinic acid는 H⁺로, phthalic acid는 가열로 분자내 탈수되어 고리형 무수물이 된다.	O	c07B.webp	297
+[카복실산의 반응] 벤조산에 NaOEt를 가하면 에스터화가 일어나 ethyl benzoate가 생긴다.	X → 산-염기 반응으로 카복실산염만 생김(ester 생성 X). SOCl₂로 acyl halide를 만든 뒤 처리.	c03A.webp	294
+[카복실산의 반응] Fischer 에스터화에서 에스터의 알콕시 산소는 알코올에서 오고, 빠지는 H₂O의 산소는 카복실산에서 온다.	O	c03A.webp	294
+[카복실산의 반응] Fischer 에스터화는 비가역이므로 물을 제거할 필요가 없다.	X → 가역 반응. Dean-Stark trap으로 H₂O를 제거해 평형을 이동.	c03A.webp	294
+[카복실산의 반응] DCC(dicyclohexylcarbodiimide)는 카복실산과 아민에서 H₂O를 빼 아마이드를 만든다: NH₃ → 1차, RNH₂ → 2차, R₂NH → 3차 아마이드.	O	c03A.webp	294
+[카복실산의 반응] malonic acid를 150°C로 가열하면 CO₂가 빠져 acetic acid가 생긴다.	O	c03B.webp	294
+[카복실산의 반응] 탈카복실화는 모든 카복실산에서 가열만으로 쉽게 일어난다.	X → malonic acid, β-keto acid처럼 β 위치에 C=O가 있을 때.	c03B.webp	294
+[카복실산의 반응] β-keto acid(acetoacetic acid)를 가열하면 acetone과 CO₂가 생긴다.	O → 모든 β-keto acid.	c03B.webp	294
+[카복실산의 반응] 카복실산을 1. BH₃, THF 2. H₃O⁺로 처리하면 알데하이드에서 멈춘다.	X → 1차 알코올까지 환원(LiAlH₄도 가능).	c03B.webp	294
+[유도체 명명법] 산 염화물은 −ic acid를 −yl chloride로 바꾼다(acetyl chloride, benzoyl bromide).	O	c04A.webp	295
+[유도체 명명법] 고리에 COCl이 붙으면 −oyl chloride를 붙인다(cyclohexanoyl chloride).	X → −carbonyl chloride(cyclohexanecarbonyl chloride).	c04A.webp	295
+[유도체 명명법] 대칭 무수물은 acid를 anhydride로 바꾸며, 비대칭 무수물은 알파벳 순서로 쓴다(acetic benzoic anhydride).	O	c04A.webp	295
+[유도체 명명법] 에스터는 모체 카복실산 이름을 먼저, 산소에 붙은 알킬기를 나중에 쓴다.	X → 산소에 결합한 알킬기를 먼저 + −ate (ethyl acetate).	c04B.webp	295
+[유도체 명명법] CH₃CH₂COOCH₃의 이름은 ethyl acetate이다.	X → methyl propanoate.	c04B.webp	295
+[유도체 명명법] 일차 아마이드는 −ic acid, −oic acid를 −amide로 바꾼다(acetamide, benzamide, 3-methylbutanamide).	O	c04B.webp	295
+[유도체 명명법] 2·3차 아마이드는 N에 붙은 알킬기를 접두사 O-를 붙여 먼저 명명한다.	X → 접두사 N- (N-ethyl-3-methylbutanamide, N,N-dimethylbenzamide).	c04B.webp	295
+[반응성] 친핵성 첨가의 반응성은 케톤이 알데하이드보다 크다.	X → 알데하이드 > 케톤.	c05.webp	295
+[반응성] 친핵성 첨가반응의 RDS는 Nu가 카보닐을 공격해 사면체 중간체를 만드는 단계이다.	O	c05.webp	295
+[반응성] 친핵성 아실 치환 반응성은 acyl chloride > anhydride > ester > amide 순이다.	O → Cl(EWG) > OCOR(EDG) > OCH₃(강EDG) > NH₂(매우 강EDG).	c05.webp	295
+[반응성] 아마이드는 NH₂가 매우 강한 EDG여서 에스터보다 아실 치환 반응성이 크다.	X → EDG가 강할수록 반응성↓ → 아마이드가 가장 낮다.	c05.webp	295
+[반응성] 아실 치환에서 이탈기 능력은 Cl⁻ > RCOO⁻ > ⁻OCH₃ > ⁻NH₂ 순이다.	O	c05.webp	295
+[반응성] 친핵성 아실 치환은 사면체 중간체에서 이탈기가 떨어져 C=O가 다시 생기는 첨가–제거 과정이다.	O	c05.webp	295
+[반응성] 카복실산 유도체는 자신보다 반응성이 큰 유도체로 쉽게 바뀐다.	X → 나보다 반응성 작은 유도체로 바뀐다(acyl chloride → anhydride → ester → amide).	c05.webp	295
+[반응성] 모든 유도체는 가수분해되면 카복실산이 되며, 반응성이 높을수록 H₂O만으로, 낮을수록 H⁺ 촉매가 필요하다.	O	c05.webp	295
+[산 할로젠화물] 산 할로젠화물의 가수분해·알코올 분해에서는 생기는 HCl을 제거하려고 pyridine 같은 염기를 넣는다.	O	c06A.webp	296
+[산 할로젠화물] 산 염화물의 알코올 분해 반응성은 1차 < 2차 < 3차 ROH 순이다.	X → 3차 < 2차 < 1차 (steric: 입체장애 작을수록 빠름).	c06B.webp	296
+[산 할로젠화물] 4-(hydroxymethyl)cyclohexanol을 acetyl chloride/pyridine과 반응시키면 1차 CH₂OH 쪽이 선택적으로 에스터화된다.	O	c06B.webp	296
+[산 할로젠화물] 산 염화물과 아민의 반응에는 아민 2당량을 쓰는데, 1당량은 HCl을 RNH₃⁺Cl⁻로 제거한다.	O	c06B.webp	296
+[산 할로젠화물] 산 염화물에 3차 아민을 반응시키면 3차 아마이드가 생긴다.	X → Nu는 NH₃, 1차, 2차 아민. 2차 아민 → 3차 amide (3차 아민은 N–H 없음).	c06B.webp	296
+[산 할로젠화물] 산 염화물을 1. LiAlH₄ 2. H₃O⁺로 처리하면 1차 알코올이 된다.	O	c06B.webp	296
+[산 할로젠화물] 산 염화물을 LiAlH(OᵗBu)₃ 또는 저온 DIBAH로 처리하면 알데하이드에서 멈춘다.	O → 약한 환원제.	c07A.webp	297
+[산 할로젠화물] 산 염화물에 Grignard 시약 2당량을 가하면 케톤에서 멈춘다.	X → 끝까지 반응해 3차 알코올.	c07A.webp	297
+[산 할로젠화물] Gilman 시약(R₂CuLi)은 Grignard보다 반응성이 커서 산 염화물과 3차 알코올까지 반응한다.	X → 반응성이 약해 케톤에서 멈춤.	c07A.webp	297
+[산 할로젠화물] Gilman 시약은 카보닐 화합물 중 아실 할라이드와만 반응한다.	O	c07A.webp	297
+[산 무수물] 산 무수물은 acetyl chloride와 아세트산 음이온의 반응으로도 만들 수 있다.	O	c07B.webp	297
+[산 무수물] 산 무수물을 가수분해하면 카복실산 2분자가 생긴다.	O	c07B.webp	297
+[산 무수물] 산 무수물의 알코올 분해 생성물은 에스터와 카복실산이다.	O	c07B.webp	297
+[산 무수물] aspirin은 salicylic acid의 COOH가 acetic anhydride와 반응해 생긴 에스터이다.	X → 페놀 O⁻가 acetic anhydride를 공격 → acetylsalicylic acid(페놀의 아세틸 에스터).	c07B.webp	297
+[산 무수물] 아세틸화는 아세틸기가 한 헤테로원자에서 다른 헤테로원자로 옮겨가는 반응이며, morphine을 아세틸화하면 heroin이 된다.	O	c07B.webp	297
+[산 무수물] 산 무수물의 아민 분해에는 생성되는 RCO₂H를 제거하려고 아민 2당량을 쓴다.	O	c08A.webp	298
+[산 무수물] acetaminophen(타이레놀)은 p-hydroxyaniline의 OH가 아세틸화된 에스터이다.	X → NH₂가 아세틸화된 아마이드.	c08A.webp	298
+[산 무수물] acetic anhydride를 1. LiAlH₄ 2. H₂O로 환원하면 ethanol 2분자가 생긴다.	O	c08A.webp	298
+[에스터] 카복실산을 diazomethane(CH₂N₂)으로 처리하면 에틸 에스터가 생긴다.	X → 메틸 에스터 + N₂.	c08B.webp	298
+[에스터] diazomethane 에스터화에서는 카복실산 음이온이 CH₃–N₂⁺를 SN2로 공격하고 N₂가 떨어진다.	O	c08B.webp	298
+[에스터] Baeyer–Villiger 산화는 케톤을 mCPBA로 처리해 카복실산을 만든다.	X → 에스터(RCOOR).	c08B.webp	298
+[에스터] Baeyer–Villiger 산화에는 mCPBA, MMPP, HCO₃H 같은 과산(RCO₃H)을 쓴다.	O	c08B.webp	298
+[에스터] BV 이동 경향(migration aptitude)은 H > 3차 > 2차 ≈ Ph ≈ Bn > 1차 > 메틸이다.	O	c08B.webp	298
+[에스터] 2-butanone을 mCPBA로 산화하면 에틸기가 이동해 ethyl acetate(CH₃COOCH₂CH₃)가 생긴다.	O → 1차(에틸) > 메틸.	c08B.webp	298
+[에스터] PhCOCH₂CH₃를 mCPBA로 산화하면 에틸기가 이동해 ethyl benzoate가 생긴다.	X → Ph가 1차 알킬보다 잘 이동 → phenyl propanoate.	c08B.webp	298
+[에스터] Baeyer–Villiger에서 이동하는 알킬기의 입체배열은 반전된다.	X → 보존된다.	c08B.webp	298
+[에스터] 분자 안에 C=C가 있어도 mCPBA는 카보닐과의 BV 반응이 우세해 에스터가 major이다.	O → 에폭사이드는 minor.	c08B.webp	298
+[에스터] 알데하이드를 mCPBA로 처리하면 에스터가 아니라 카복실산이 생긴다.	O → H 이동 우선.	c08B.webp	298
+[에스터] 에스터의 산 가수분해는 Fischer 에스터화의 역반응으로 가역적이다.	O	c08C.webp	298
+[에스터] 에스터의 염기 가수분해(비누화)는 가역 반응이다.	X → 비가역. 생긴 카복실산(pKa 4.7)이 CH₃O⁻에 탈양성자화되어 카복실산염이 된다.	c08C.webp	298
+[에스터] 에스터를 NH₃로 처리하면 1차 아마이드와 R′OH가 생긴다.	O → Nu: NH₃, 1차, 2차 아민.	c09A.webp	299
+[에스터] 에스터를 1. LiAlH₄ 2. H₂O로 환원하면 산 부분과 알코올 부분에서 각각 1차 알코올이 생긴다.	O	c09A.webp	299
+[에스터] 에스터를 1. DIBAH 2. H₃O⁺로 처리하면 알데하이드와 알코올이 생긴다.	O	c09A.webp	299
+[에스터] 에스터에 Grignard 시약 2당량을 가하면 3차 알코올이 생긴다.	O	c09A.webp	299
+[아마이드] 아마이드는 산(H₃O⁺)·염기(NaOH, H₂O) 조건에서 가수분해되어 카복실산과 NH₃가 된다.	O	c09B.webp	299
+[아마이드] 아마이드를 1. LiAlH₄ 2. H₂O로 환원하면 1차 알코올이 생긴다.	X → C=O가 CH₂로 → 아민(RCH₂NH₂).	c09B.webp	299
+[아마이드] 락탐(2-pyrrolidinone)을 LiAlH₄로 환원하면 pyrrolidine이 생긴다.	O	c09B.webp	299
+[아마이드] 1차 아마이드를 SOCl₂ 또는 P₂O₅로 탈수하면 나이트릴(R–C≡N)이 생긴다.	O → + SO₂ + 2HCl.	c09B.webp	299
+[아마이드] 2차·3차 아마이드도 SOCl₂로 탈수해 나이트릴을 만들 수 있다.	X → N–H가 2개 필요 → 1차 amide만 가능.	c09B.webp	299
+[아마이드] 아마이드는 카복실산 + 2NH₃, 무수물 + 2NH₃, 에스터 + NH₃로 만들 수 있다.	O	c09A.webp	299
