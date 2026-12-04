@@ -1,0 +1,54 @@
+[명명법] 1차 아민은 알킬아민(alkylamine)으로 부르거나, 모체 이름의 −e 대신 −amine을 붙여 명명한다(ethylamine = ethanamine).	O	a1A.webp	312
+[명명법] tert-butylamine의 IUPAC 이름은 2-methylpropan-1-amine이다.	X → 2-methylpropan-2-amine (NH₂가 C2에 결합).	a1A.webp	312
+[명명법] 대칭인 2·3차 아민은 알킬기 앞에 di 또는 tri를 붙인다(triethylamine, diphenylamine).	O	a1A.webp	312
+[명명법] 비대칭인 2·3차 아민은 가장 작은 알킬기를 모체로 하고, 나머지를 N-치환기로 쓴다.	X → 가장 큰 알킬기를 모체로 선택한 N-치환된 1차 아민으로 명명.	a1A.webp	312
+[명명법] 사이클로헥실기에 N(CH₃)(CH₂CH₃)가 붙은 아민의 이름은 N-ethyl-N-methylcyclohexylamine이다.	O	a1A.webp	312
+[아민 제법] 나이트릴을 1. LiAlH₄, ether 2. H₂O로 환원하면 1차 아민이 생긴다.	O → H⁻가 C≡N에 두 번 첨가.	a1B.webp	312
+[아민 제법] benzyl bromide를 1. NaCN 2. LiAlH₄ 3. H₂O로 처리하면 탄소 수가 같은 benzylamine이 생긴다.	X → CN 탄소가 더해져 탄소 1개 늘어난 2-phenylethylamine(PhCH₂CH₂NH₂).	a1B.webp	312
+[아민 제법] benzyl bromide를 1. NaN₃ 2. LiAlH₄로 처리하면 탄소 수가 같은 benzylamine이 생긴다.	O → SN2로 아자이드 → 환원, N₂ 이탈.	a3B.webp	313
+[아민 제법] 아마이드를 LiAlH₄로 환원하면 1차 아마이드는 1차, 2차는 2차, 3차는 3차 아민이 된다.	O → C=O가 CH₂로.	a3A.webp	313
+[아민 제법] 아마이드를 LiAlH₄로 환원하면 C=O가 알코올로 바뀐 아미노 알코올이 생긴다.	X → C=O가 CH₂로 바뀌어 아민이 된다.	a3A.webp	313
+[아민 제법] 2-pyrrolidinone(락탐)을 1. LiAlH₄ 2. H₂O로 환원하면 pyrrolidine이 생긴다.	O	a3A.webp	313
+[아민 제법] 니트로벤젠을 1. SnCl₂, H₃O⁺ 2. NaOH(work-up)로 처리하면 aniline이 생긴다.	O → Sn/HCl, Fe/HCl, H₂/Pt도 가능.	a3A.webp	313
+[아민 제법] 니트로 화합물의 환원은 주로 알킬 아민 제법으로 쓰인다.	X → 아릴아민 제법.	a3A.webp	313
+[아민 제법] NH₃와 R−X의 SN2 반응으로 1차 아민만 선택적으로 얻을 수 있다.	X → 1·2·3차 아민과 4차 암모늄염이 섞여 생긴다.	a3B.webp	313
+[아민 제법] Gabriel 합성은 phthalimide를 KOH, RX로 알킬화(SN2)한 뒤 NaOH/H₂O 또는 hydrazine으로 처리해 1차 아민을 얻는다.	O → imide 가수분해(아마이드 가수분해와 유사).	a3C.webp	313
+[아민 제법] Gabriel 아민 합성은 2차 아민 제법이다.	X → 1차 아민 제법.	a3C.webp	313
+[환원성 아민화] 케톤에 NH₃와 NaBH₄를 가하면 이민(양이온) 중간체를 거쳐 1차 아민이 생긴다.	O	a4A.webp	314
+[환원성 아민화] 환원성 아민화의 친핵체로는 NH₃, 1차, 2차, 3차 아민을 모두 쓸 수 있다.	X → NH₃, 1차, 2차 아민만. 3차 아민은 X.	a4A.webp	314
+[환원성 아민화] 케톤에 2차 아민(R₂NH)으로 환원성 아민화를 하면 3차 아민이 생긴다.	O	a4A.webp	314
+[환원성 아민화] NaBH₃CN과 NaBH(OAc)₃는 NaBH₄보다 반응성이 큰 환원제이다.	X → 반응성이 더 낮은(약한) 환원제.	a4A.webp	314
+[Hofmann 자리옮김] Hofmann 자리옮김은 1차 아마이드를 NaOH, Br₂, H₂O로 처리해 탄소 1개 줄어든 1차 아민과 CO₂를 얻는다.	O	a4B.webp	314
+[Hofmann 자리옮김] Hofmann 자리옮김의 중간체는 isocyanate(R−N=C=O)이다.	O	a4B.webp	314
+[Hofmann 자리옮김] Hofmann 자리옮김의 반응물은 acyl azide이다.	X → 1차 아마이드. acyl azide는 Curtius.	a4B.webp	314
+[Hofmann 자리옮김] benzoyl chloride를 1. 2NH₃ 2. NaOH, Br₂ 3. H₂O로 처리하면 benzamide를 거쳐 aniline이 생긴다.	O	a5.webp	178
+[Curtius 자리옮김] Curtius 자리옮김은 acyl azide를 가열한 뒤 H₂O로 처리해 탄소 1개 줄어든 1차 아민, CO₂, N₂를 얻는다.	O	a4B.webp	314
+[Curtius 자리옮김] benzoyl chloride를 1. NaN₃ 2. Δ, H₂O로 처리하면 탄소 수가 같은 benzylamine이 생긴다.	X → acyl azide를 거쳐 C=O 탄소가 CO₂로 빠져 aniline(PhNH₂).	a5.webp	178
+[Curtius 자리옮김] trans-2-phenylcyclopropanecarbonyl chloride를 NaN₃, Δ, H₂O로 처리하면 이동하는 탄소의 입체배열이 보존된 trans 아민이 생긴다.	O	a4B.webp	314
+[염기성] 비공유전자쌍이 편재될수록, 짝산이 안정할수록 Kb가 크다.	O	a2A.webp	312
+[염기성] pyrrole은 pyridine보다 염기성이 크다.	X → pyrrole의 N 비공유전자쌍은 p 오비탈에서 방향족 고리에 비편재 → 염기성 작음. pyridine은 sp² 오비탈에 편재.	a2A.webp	312
+[염기성] imidazole의 N−H 질소는 pyrrole과, 다른 질소는 pyridine과 비슷한 성질을 가진다.	O	a2A.webp	312
+[염기성] Kb는 alkylamine > pyridine > aryl amine(aniline) > pyrrole > amide 순이다.	O	a2A.webp	312
+[염기성] alkylamine이 pyridine보다 염기성이 큰 것은 sp³ 질소의 s-성질이 작아 비공유전자쌍이 더 편재되기 때문이다.	O	a2A.webp	312
+[염기성] aniline은 비공유전자쌍이 벤젠 고리에 편재되어 alkylamine보다 염기성이 크다.	X → 공명으로 비편재 → alkylamine보다 염기성 작다.	a2A.webp	312
+[염기성] 아마이드의 C−N 결합은 자유롭게 회전하고 쌍극자 모멘트가 작다.	X → 공명으로 부분 이중결합 → 회전 X, 쌍극자 모멘트 큼.	a2A.webp	312
+[염기성] acetamide는 acetic acid보다 끓는점·녹는점이 높다.	O → 큰 쌍극자 모멘트·수소결합.	a2A.webp	312
+[알킬아민 염기성] 수용액에서 알킬아민의 염기성은 2° > 1° > 3° > NH₃ 순이다.	O → 편재 + 짝산 안정성(수화).	a2B.webp	312
+[알킬아민 염기성] 기체 상태에서도 알킬아민의 염기성은 2° > 1° > 3° > NH₃ 순이다.	X → 기체는 편재(EDG 수)만 → 3° > 2° > 1° > NH₃.	a2B.webp	312
+[알킬아민 염기성] 수용액에서 3차 아민의 염기성이 예외적으로 낮은 것은 짝산의 N−H가 적어 물에 의한 수화 안정화가 작기 때문이다.	O	a2B.webp	312
+[추출] 아민·알코올 추출의 원리는 두 물질의 끓는점 차이이다.	X → 산염기 반응에 의한 용해도 차이.	a2C.webp	312
+[추출] cyclohexylamine과 cyclohexanol의 ether 용액에 HCl과 H₂O를 넣으면 아민은 암모늄염이 되어 수층으로 옮겨가고, 알코올은 ether층에 남는다.	O	a2C.webp	312
+[추출] 분리한 수층에 NaOH와 ether를 넣으면 아민은 극성이 큰 염 상태로 수층에 계속 남는다.	X → NaOH로 중성 아민이 되어 극성이 낮아져 유기층(ether)으로 이동.	a2C.webp	312
+[Hofmann 제거] Hofmann 제거는 아민을 과량의 CH₃I로 4차 암모늄염으로 만든 뒤 Ag₂O, H₂O, 가열로 E2 제거하는 반응이다.	O → Ag₂O, H₂O가 ⁻OH(염기)를 공급.	a6A.webp	315
+[Hofmann 제거] Hofmann 제거는 Zaitsev 규칙에 따라 더 치환된 알켄이 주생성물이다.	X → Anti-Zaitsev, 덜 치환된 알켄(Hofmann 생성물).	a6A.webp	315
+[Hofmann 제거] Hofmann 제거에서 떼어지는 H의 선호도는 입체장애 때문에 1차 > 2차 > 3차 H이다.	O → 그래서 N-에틸기의 1차 H가 떨어져 H₂C=CH₂가 생기기도 한다.	a6A.webp	315
+[다이아조늄] aniline을 HNO₂/H₂SO₄(또는 NaNO₂/HCl)로 처리하면 다이아조늄염이 생긴다.	O	a6A.webp	315
+[다이아조늄] 벤젠의 니트로화 시약은 HNO₂/H₂SO₄이다.	X → HNO₃/H₂SO₄. HNO₂는 다이아조화.	a6A.webp	315
+[Sandmeyer 반응] 다이아조늄염을 CuCl/HCl, CuBr/HBr, CuCN/KCN으로 처리하면 각각 chlorobenzene, bromobenzene, benzonitrile이 생긴다.	O → Cu를 이용하는 시약.	a6B.webp	315
+[Sandmeyer 반응] 다이아조늄염에서 iodobenzene을 만들려면 반드시 CuI가 필요하다.	X → NaI 또는 KI(Cu 불필요).	a6B.webp	315
+[Sandmeyer 반응] 다이아조늄염을 Cu₂O, Cu(NO₃)₂, H₂O로 처리하면 phenol이 생긴다.	O	a6B.webp	315
+[Sandmeyer 반응] 다이아조늄염을 H₃PO₂로 처리하면 phenol이 생긴다.	X → N₂⁺가 H로 치환되어 벤젠.	a6B.webp	315
+[Sandmeyer 반응] 다이아조늄염을 HBF₄로 처리하면 fluorobenzene이 생긴다.	O	a6B.webp	315
+[다이아조늄 짝지음] 다이아조늄염과 phenol·aniline의 짝지음 반응으로 −N=N−을 가진 밝은 색의 azo 화합물이 생긴다.	O	a6C.webp	315
+[다이아조늄 짝지음] 다이아조늄 짝지음에서 다이아조늄염은 친핵체, phenol은 친전자체로 작용한다.	X → 다이아조늄염 = 친전자체, 전자가 풍부한 phenol·aniline 고리(para 위치)가 친핵체.	a6C.webp	315
+[다이아조늄 짝지음] 짝지음(conjugation) 길이가 길수록 전자전이에 필요한 에너지가 작아 λmax가 길어진다.	O	a6C.webp	315
