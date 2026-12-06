@@ -1,0 +1,55 @@
+[Hofmann 자리옮김] 2-methyl-2-phenylpropan-1-ol을 CrO₃/H₂SO₄로 산화하면 2-methyl-2-phenylpropanoic acid가 생긴다.	O → 1차 알코올 + CrO₃(존스 시약) → 카복실산(1번 중간생성물 A).	x01.webp	378
+[Hofmann 자리옮김] 2-methyl-2-phenylpropanoic acid를 1) SOCl₂ 2) 2NH₃로 처리한 중간생성물 B는 산염화물이다.	X → 산염화물을 거쳐 NH₃ 2당량과 반응한 1차 아마이드(2-methyl-2-phenylpropanamide). ⚠ 필기와 다름: 1번 B 옆에 산염화물을 그려 둠 — 2NH₃까지 처리한 B는 아마이드.	x01.webp	378
+[Hofmann 자리옮김] 2-methyl-2-phenylpropanamide를 NaOH, Br₂, H₂O로 처리하면 Ph−C(CH₃)₂−Br가 생긴다.	X → 내가 고른 ③. Hofmann 자리옮김(1차 아마이드, isocyanate 중간체) → 탄소 1개 줄어든 2-phenylpropan-2-amine(정답 ①).	x01.webp	378
+[Hofmann 자리옮김] 2-methyl-2-phenylpropan-1-ol에서 산화 → 아마이드화 → Hofmann 자리옮김을 거친 최종 생성물은 2-phenylpropan-2-amine(Ph−C(CH₃)₂−NH₂)이다.	O → 1번 정답 ①.	x01.webp	378
+[환원성 아민화] 4-methylpentanoyl chloride를 (CH₃)₂CuLi로 처리하면 메틸 케톤(5-methylhexan-2-one)에서 반응이 멈춘다.	O → Gilman 시약은 산염화물과만 반응해 케톤에서 멈춘다(2번 A).	x02.webp	379
+[환원성 아민화] 4-methylpentanoyl chloride에 CH₃Li를 쓰면 메틸 케톤에서 반응이 멈춘다.	X → 유기리튬은 케톤과도 반응해 3차 알코올까지 간다. 그래서 2번 A는 (CH₃)₂CuLi.	x02.webp	379
+[환원성 아민화] 5-methylhexan-2-one과 (CH₃)₂NH로 3차 아민을 만드는 2번 시약 B는 NaH이다.	X → 내가 고른 ①. NaH는 염기일 뿐 이미늄을 환원하지 못한다 → B = NaBH₃CN(환원성 아민화, 정답 ③).	x02.webp	379
+[환원성 아민화] N,N-dimethyl-5-methylhexan-2-amine을 1) 과량 CH₃I, Na₂CO₃ 2) Ag₂O, H₂O 3) 가열로 처리하면 말단 알켄인 5-methylhex-1-ene이 생긴다.	O → Hofmann 제거 = Anti-Zaitsev(덜 치환된 알켄).	x02.webp	379
+[Curtius·BV·Claisen] 1-phenylcyclopentane-1-carbonyl chloride를 1) NaN₃ 2) 가열 3) H₂O로 처리하면 N-phenylcyclopentanamine이 생긴다.	X → Curtius 자리옮김: C=O가 CO₂로 빠지고 NH₂가 고리 탄소에 붙은 1-phenylcyclopentan-1-amine.	x03.webp	380
+[Curtius·BV·Claisen] Baeyer–Villiger 산화에서 메틸기는 1차 알킬기보다 잘 이동한다.	X → 이동 경향 H > 3° > 2° ≈ phenyl ≈ benzyl > 1° > CH₃ (메틸이 가장 느리다, 3번 ㄴ 필기).	x03.webp	380
+[Curtius·BV·Claisen] 바이사이클로 케톤을 m-CPBA로 처리하면, 메틸이 붙어 더 치환된 α-탄소가 이동해 산소가 그 탄소와 카보닐 사이에 삽입된 락톤이 생긴다.	O → 3번 ㄴ(옳음).	x03.webp	380
+[Curtius·BV·Claisen] 알릴 바이닐 에터 구조를 가열하면 [3,3] Claisen 자리옮김으로 알릴기가 α-탄소로 옮겨간 케톤(γ,δ-불포화 카보닐)이 생긴다.	O → 3번 ㄷ(옳음). 정답 ④ ㄴ, ㄷ.	x03.webp	380
+[같은 생성물 만들기] butanoyl chloride를 1) NaN₃ 2) H₂O, 가열로 처리하면 butylamine이 생긴다.	X → Curtius로 탄소 1개 줄어든 propylamine. 4번 ㄱ만 다른 생성물.	x04.webp	381
+[같은 생성물 만들기] 1-bromopropane을 KCN으로 처리한 뒤 1) LiAlH₄ 2) H₂O로 환원하면 butylamine이 생긴다.	O → 나이트릴로 탄소 1개 늘어남(4번 ㄴ).	x04.webp	381
+[같은 생성물 만들기] butanal을 NH₃, NaBH₃CN으로 처리하면 butylamine이 생긴다.	O → 환원성 아민화(4번 ㄷ).	x04.webp	381
+[같은 생성물 만들기] 1-bromobutane을 potassium phthalimide와 반응시킨 뒤 과량의 ⁻OH, H₂O로 처리하면 butylamine이 생긴다.	O → Gabriel 아민 합성(4번 ㄹ). 정답 ⑤ ㄴ, ㄷ, ㄹ.	x04.webp	381
+[다이아조늄 반응] 2-methyl-5-nitroacetanilide의 메틸기를 COOH로 바꾸는 5번 (가)로는 PCC를 쓸 수 있다.	X → 벤질 위치 산화는 KMnO₄. PCC는 1차 알코올 → 알데하이드 산화제.	x05.webp	382
+[다이아조늄 반응] 5번에서 아세트아마이드를 H₃O⁺로 처리하는 단계는 아세틸 보호기를 가수분해해 NH₂를 드러내는 과정이다.	O	x05.webp	382
+[다이아조늄 반응] 다이아조늄염의 N₂⁺를 OH로 바꾸는 5번 (나)는 H₃PO₂이다.	X → 내가 고른 ②. H₃PO₂는 N₂⁺를 H로 바꾼다. OH는 H₂O/Cu₂O/Cu²⁺(정답 ①).	x05.webp	382
+[다이아조늄 반응] 니트로기를 아미노기로 환원하는 5번 (다)로는 NaBH₄를 쓴다.	X → 내가 고른 ②. NaBH₄는 니트로기를 환원하지 못한다 → SnCl₂/HCl(Fe/HCl, Sn/HCl, H₂/Pt).	x05.webp	382
+[다이아조늄 반응] 2-amino-5-nitrophenol을 NaNO₂, HCl 후 CuCN으로 처리하면 2-hydroxy-4-nitrobenzonitrile이 생긴다.	O → Sandmeyer(13번 A).	x13.webp	390
+[다이아조늄 반응] aryl nitrile을 H₃O⁺로 가수분해하면 카복실산이 되고, 이어 Fe/HCl로 니트로를 환원하면 p-aminosalicylic acid가 된다.	O → 13번 B = 나이트릴 가수분해, C = Fe/HCl·Sn/HCl·H₂/Pt.	x13.webp	390
+[다이아조늄 반응] p-toluidine을 1) NaNO₂, HCl 2) HBF₄로 처리하면 4-fluorotoluene이 생긴다.	O → HBF₄는 N₂⁺를 F로 바꾼다(14번).	x14.webp	390
+[다이아조늄 반응] 3-chloroaniline을 NaNO₂, HBr 후 CuBr로 처리하면 NH₂는 그대로 남은 3-bromoaniline이 생긴다.	X → NH₂가 N₂⁺가 되어 Br로 치환 → 1-bromo-3-chlorobenzene(18번 ㄱ).	x18.webp	393
+[아민 반응 판별] pyrrole을 Br₂(0°C)로 브로민화하면 3-bromopyrrole이 주생성물이다.	X → 6번 ㄱ. 양이온 중간체가 더 안정한 C2 위치에 치환 → 2-bromopyrrole.	x06.webp	383
+[아민 반응 판별] cyclohexanone을 Et₂NH, NaBH₃CN으로 처리하면 이미늄 이온을 거쳐 N,N-diethylcyclohexanamine이 생긴다.	O → 6번 ㄴ. 2차 아민 → 3차 아민.	x06.webp	383
+[아민 반응 판별] N-에틸 2차 아민을 과량 CH₃I, Ag₂O/H₂O/가열로 처리하면, 입체장애가 가장 작은 에틸기의 1° H가 떨어져 CH₂=CH₂와 3차 아민이 생긴다.	O → 6번 ㄷ. 정답 ④ ㄴ, ㄷ(나는 ⑤ 선택).	x06.webp	383
+[아자이드 반응] phenylacetyl azide를 H₂O와 가열하면 2-phenylethylamine이 생긴다.	X → 7번 ㄱ. Curtius로 CO₂·N₂가 빠져 탄소 1개 줄어든 benzylamine.	x07.webp	384
+[아자이드 반응] 2-phenylethyl azide를 1) LiAlH₄ 2) H₂O로 환원하면 N₂가 빠지고 2-phenylethylamine이 생긴다.	O → 7번 ㄴ.	x07.webp	384
+[아자이드 반응] phenyl azide와 dimethyl acetylenedicarboxylate(MeO₂C−C≡C−CO₂Me)는 [3+2] 고리첨가로 1,2,3-triazole을 만든다.	O → 7번 ㄷ. 아자이드 = 1,3-쌍극자. 정답 ④ ㄴ, ㄷ.	x07.webp	384
+[아민 생성 판별] 2,2-dimethyl-3-phenylpropanamide를 NaOH, Cl₂, H₂O로 처리하면 2,2-dimethyl-3-phenylpropan-1-amine이 생긴다.	X → 8번 ㄴ. Hofmann 자리옮김으로 C=O 탄소가 CO₂로 빠져 2-methyl-1-phenylpropan-2-amine.	x08.webp	385
+[아민 생성 판별] Hofmann 자리옮김은 Br₂로만 진행되고 Cl₂로는 일어나지 않는다.	X → 8번 ㄴ 조건처럼 NaOH, Cl₂로도 진행된다.	x08.webp	385
+[아민 생성 판별] phenylacetaldehyde를 CH₃NH₂, NaBH₃CN으로 처리하면 N-methyl-2-phenylethylamine이 생긴다.	O → 8번 ㄷ. 이미늄에 H⁻ 첨가.	x08.webp	385
+[아민 생성 판별] N,N-dimethyl-2-phenylacetamide를 1) LiAlH₄ 2) H₂O로 환원하면 N,N-dimethyl-2-phenylethylamine이 생긴다.	O → 8번 ㄱ. 정답 ③ ㄱ, ㄷ.	x08.webp	385
+[제거 반응 비교] 1-methylcyclohexanol을 POCl₃/pyridine(0°C)으로 처리하면 E2 탈수로 1-methylcyclohexene이 생긴다.	O → 9번 ㄱ. 3°ROH, E2.	x09.webp	386
+[제거 반응 비교] 1-methylcyclohexylamine을 과량 CH₃I 후 Ag₂O, H₂O, 가열로 처리하면 1-methylcyclohexene이 주생성물이다.	X → 9번 ㄷ. Hofmann 제거는 CH₃의 1° H를 떼어 methylenecyclohexane(덜 치환된 알켄).	x09.webp	386
+[제거 반응 비교] cyclohexanone에 Ph₃P=CH₂(Wittig 시약)을 가하면 1-methylcyclohexene이 생긴다.	X → C=O 자리에 C=CH₂ → methylenecyclohexane(9번 ㄴ).	x09.webp	386
+[제거 반응 비교] 1-methylazepane에 (CH₃I → Ag₂O, H₂O → 가열)을 한 번 하면 고리가 유지된 cycloheptene이 생긴다.	X → 첫 Hofmann 제거로 고리가 열린 아민(Me₂N−(CH₂)₄−CH=CH₂)이 된다.	x17.webp	392
+[제거 반응 비교] 1-methylazepane에 Hofmann 제거를 두 번 하면 1,5-hexadiene과 N(CH₃)₃가 생긴다.	O → 17번 정답 ⑤.	x17.webp	392
+[제거 반응 비교] Cope 제거는 3차 아민을 H₂O₂로 N-oxide로 만든 뒤 가열해 알켄과 R₂N−OH를 얻는 반응이다.	O → 18번 ㄷ.	x18.webp	393
+[제거 반응 비교] Cope 제거는 Hofmann 제거처럼 anti 제거로 진행된다.	X → N-oxide의 O⁻가 β-H를 떼는 고리형 syn 제거.	x18.webp	393
+[제거 반응 비교] Cope 제거는 Hofmann 제거처럼 항상 덜 치환된 알켄만 만든다.	X → syn β-H가 있는 곳과 반응하므로 Zaitsev·Hofmann 생성물이 모두 나올 수 있다.	x18.webp	393
+[환원과 판별] N-methylbutanamide를 1) LiAlH₄, ether 2) H₃O⁺로 환원하면 N-methylbutan-1-amine이 생긴다.	O → 10번 ②.	x10.webp	387
+[환원과 판별] ethyl 4-oxopentanoate를 ethylene glycol, H⁺로 처리하면 케톤만 아세탈로 보호되고 에스터는 그대로 남는다.	O → 10번 ③.	x10.webp	387
+[환원과 판별] benzaldehyde를 CH₃CH₂NH₂, NaBH₃CN으로 처리하면 N-ethylaniline(Ph−NH−Et)이 생긴다.	X → 10번 정답 ⑤. 질소는 카보닐 탄소에 붙으므로 N-ethylbenzylamine(PhCH₂−NH−Et).	x10.webp	387
+[환원과 판별] phenylacetonitrile을 1) LiAlH₄ 2) H₂O로 환원하면 탄소 수가 하나 줄어든 benzylamine이 생긴다.	X → 나이트릴 탄소가 CH₂NH₂로 남아 2-phenylethanamine(12번 ㄱ).	x12.webp	389
+[환원과 판별] 2-phenylethyl bromide를 potassium phthalimide와 반응시킨 뒤 H₂N−NH₂로 처리하면 2-phenylethanamine이 생긴다.	O → 12번 ㄴ(Gabriel, hydrazine 분해).	x12.webp	389
+[환원과 판별] N-(2-phenylethyl)acetamide를 1) LiAlH₄ 2) H₂O로 환원하면 2-phenylethanamine이 생긴다.	X → 12번 ㄷ. C=O가 CH₂로 → 2차 아민 N-ethyl-2-phenylethanamine. 정답 ③ ㄱ, ㄴ(나는 ⑤ 선택).	x12.webp	389
+[Curtius·BV·Claisen] cyclopropanecarbonyl chloride를 1) NaN₃ 2) 가열 3) H₂O로 처리하면 cyclopropanecarboxamide(−CONH₂)가 생긴다.	X → 18번 ㄴ. Curtius로 탄소 1개 줄어든 cyclopropylamine(이동 탄소 입체 보존).	x18.webp	393
+[분할] acetophenone의 이민을 NaBH₄로 환원하면 (S)-1-phenylethylamine만 생긴다.	X → 평면 이민의 양면 공격 → 라세미 혼합물(11번 ㄱ).	x11.webp	388
+[분할] 라세미 1-phenylethylamine에 (S)-malic acid 같은 카이랄 산을 가하면 (S,S)·(R,S) 부분입체이성질체 염의 혼합물이 생긴다.	O → 11번 ㄴ.	x11.webp	388
+[분할] 두 거울상이성질체 아민은 용해도가 서로 달라서 염을 만들지 않고도 결정화로 분리할 수 있다.	X → 거울상이성질체는 물성이 같다 → 부분입체이성질체 염으로 바꿔 용해도 차이로 분리(분할).	x11.webp	388
+[분할] 분할에 쓰는 카이랄 시약은 아민과 반응성이 있고 카이랄 중심을 가져야 한다.	O → 11번 필기.	x11.webp	388
+[입체선택성] 2-methyl-5-tert-butylcyclohexanone을 PhCH₂NH₂, NaBH₄로 환원성 아민화하면, H⁻가 이웃 메틸기의 반대쪽 면으로 공격해 NHBn과 메틸이 cis인 생성물이 생긴다.	O → 15번 필기('뒤'에서 H⁻ 공격). tBu는 equatorial에 고정.	x15.webp	391
+[입체선택성] 15번 환원성 아민화에서 H⁻는 메틸기와 같은 쪽 면으로 공격해 NHBn과 메틸이 trans가 된다.	X → 입체장애가 작은 메틸 반대쪽 면으로 공격 → NHBn과 메틸 cis.	x15.webp	391
